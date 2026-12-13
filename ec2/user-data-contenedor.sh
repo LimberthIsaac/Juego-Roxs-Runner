@@ -9,7 +9,8 @@
 #  La versión clásica con nginx está en ec2/user-data-clasico.sh
 # =============================================================
 set -e
-REPO="https://github.com/roxsross/roxs-runner-fest.git"
+# REPO="https://github.com/roxsross/roxs-runner-fest.git"
+REPO="https://github.com/LimberthIsaac/Juego-Roxs-Runner.git"
 
 apt-get update -y
 apt-get install -y docker.io git
